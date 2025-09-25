@@ -1,0 +1,26 @@
+:root { font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif; }
+body { margin: 0; color: #222; }
+.gradiente { 
+  background: linear-gradient(180deg,#fff 0%, #ffe8f4 40%, #fff 100%); 
+  min-height: 100vh;
+}
+.cabecera { padding: 16px 24px; border-bottom: 1px solid #eee; }
+.cabecera h1 { margin: 0; font-size: 28px; }
+.contacto { display: flex; align-items: center; gap: 8px; margin-top: 8px; flex-wrap: wrap; }
+.contacto img { width: 20px; height: 20px; object-fit: contain; }
+
+.hero { text-align: center; padding: 48px 24px; }
+.hero h2 { font-size: 32px; margin: 0 0 12px; }
+.hero p { font-size: 18px; margin: 0 0 20px; }
+.btn { 
+  display: inline-block; padding: 12px 20px; border-radius: 10px; 
+  background: #ff3b7f; color: #fff; text-decoration: none; font-weight: 600;
+}
+.btn:hover { filter: brightness(0.95); }
+
+.descuentos { padding: 32px 24px; max-width: 900px; margin: 0 auto; }
+.descuentos h3 { margin-top: 0; }
+.iconos { display: grid; grid-template-columns: repeat(auto-fit, minmax(120px, 1fr)); gap: 16px; align-items: center; }
+.iconos img { width: 100%; max-width: 160px; justify-self: center; }
+.icon { width: 120px; height: 120px; display: block; }
+.icon path, .icon circle { fill: #444; } /* puedes cambiar el color cuando quieras */
